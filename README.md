@@ -15,7 +15,7 @@ brew install NightMare8587/tap/mrt
 macOS / Linux (script):
 
 ```
-curl -fsSL https://mrt-web-production.up.railway.app/install.sh | sh
+curl -fsSL https://mrt.pulkit.club/install.sh | sh
 ```
 
 Windows: download the `.zip` for your CPU from the [latest release](../../releases/latest) and put `mrt.exe` on your PATH.
